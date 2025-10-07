@@ -14,7 +14,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: reviews
+  IMAGE_NAME: reviews-test
 
 jobs:
   build-and-push:
